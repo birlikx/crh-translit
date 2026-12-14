@@ -1,0 +1,37 @@
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+.textarea-no-resize {
+    resize: none;
+}
+
+textarea::-webkit-scrollbar {
+    width: 8px;
+}
+
+textarea::-webkit-scrollbar-track {
+    background: #f1f5f9;
+}
+
+textarea::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+
+textarea::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* Dark mode scrollbar */
+.dark textarea::-webkit-scrollbar-track {
+    background: #1e293b;
+}
+
+.dark textarea::-webkit-scrollbar-thumb {
+    background: #475569;
+}
+
+.dark textarea::-webkit-scrollbar-thumb:hover {
+    background: #64748b;
+}
