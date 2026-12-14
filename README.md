@@ -2,7 +2,7 @@
 
 A fast, client-side, bidirectional transliteration tool for the Crimean Tatar language (`ISO 639-3: crh`). Converts text between Crimean Tatar Cyrillic (`crh-Cyrl`) and Crimean Tatar Latin (`crh-Latn`, 1992/2021 standard orthography) entirely in the browser.
 
-[**Live Demo**](https://tseyt.github.io/crh-translit)
+[**Live Demo**](https://birlikx.github.io/crh-translit)
 
 ## **Features**
 
@@ -38,7 +38,7 @@ Cyrillic often encodes two sounds (yotated vowels) or palatalization in a single
 Since this is a static web application, no build step is required:
 
 1. **Clone the repo**
-   `git clone https://github.com/tseyt/crh-translit.git`
+   `git clone https://github.com/birlikx/crh-translit.git`
 
 2. **Run locally**
    * Open `index.html` in any web browser, or
@@ -61,7 +61,7 @@ Since this is a static web application, no build step is required:
 
 ## **Related Projects**
 
-* [**tseyt/miras-quran**](https://github.com/tseyt/miras-quran) ([Live Demo](https://tseyt.github.io/miras-quran/)) — Open-source semantic Quranic study tool and dual-script (`crh-Latn` / `crh-Cyrl`) Crimean Tatar Quran dataset.
+* [**birlikx/miras-quran**](https://github.com/birlikx/miras-quran) ([Live Demo](https://birlikx.github.io/miras-quran/)) — Open-source semantic Quranic study tool and dual-script (`crh-Latn` / `crh-Cyrl`) Crimean Tatar Quran dataset.
 
 ## **Contributing**
 
