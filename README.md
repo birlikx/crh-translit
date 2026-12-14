@@ -44,6 +44,21 @@ Since this is a static web application, no build step is required:
    * Open `index.html` in any web browser, or
    * Serve locally with `python3 -m http.server`
 
+3. **Run unit tests** (Node.js 18+)
+   `node --test tests/*.test.js`
+
+### **Project Structure**
+
+```
+├── index.html              # Semantic page markup & SEO metadata
+├── styles.css              # Custom scrollbar & typography styles
+├── src/
+│   ├── transliterator.js   # Pure bidirectional crh-Cyrl <-> crh-Latn engine
+│   └── app.js              # DOM bindings, theme toggle, file I/O & reference grid
+└── tests/
+    └── transliterator.test.js
+```
+
 ## **Related Projects**
 
 * [**tseyt/miras-quran**](https://github.com/tseyt/miras-quran) ([Live Demo](https://tseyt.github.io/miras-quran/)) — Open-source semantic Quranic study tool and dual-script (`crh-Latn` / `crh-Cyrl`) Crimean Tatar Quran dataset.
